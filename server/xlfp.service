@@ -1,0 +1,13 @@
+[Unit]
+Description=FreightPilot server (Miniflare running worker.js)
+After=network-online.target
+
+[Service]
+WorkingDirectory=/data/xlfp-server/app
+ExecStart=/data/xlfp-server/node/bin/node server.mjs
+Restart=always
+RestartSec=5
+SuccessExitStatus=143
+
+[Install]
+WantedBy=default.target

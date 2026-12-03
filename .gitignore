@@ -23,3 +23,6 @@ feishu_mail_cache.tmp
 feishu_mail_raw/
 _update/
 version.txt
+
+# KV 迁移导出（含管理员码）
+kv_export*.json
